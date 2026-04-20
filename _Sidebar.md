@@ -1,17 +1,17 @@
 # Xbox Player Data API
 
-## Home
+## [Home](Home)
 
-## Getting Started
+## [Getting Started](Getting-Started)
 
-## Authentication
+## [Authentication](Authentication)
 
-## Endpoints
+## [Endpoints](Endpoints)
 
-## Data Models
+## [Data Models](Data-Models)
 
-## Error Handling
+## [Error Handling](Error-Handling)
 
-## Concepts
+## [Concepts](Concepts)
 
-## Disclaimer
+## [Disclaimer](Disclaimer)
