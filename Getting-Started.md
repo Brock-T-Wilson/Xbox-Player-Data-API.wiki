@@ -14,11 +14,11 @@ _The Xbox Player Data API allows you to retrieve:_
 * Achievements
 * Gameplay Statistics
 
-## Postman   
+## What is Postman?  
 <img width="250" height="97" alt="Postman LOGO" src="https://github.com/user-attachments/assets/917e04d4-0c05-4d8e-bf93-42e4f0ccb48f" />
 
 
-_Postman is a collaborative API platform used by developers to design, build, test, and manage the entire lifecycle of APIs. To use this platform you can visit www.postman.com in your web browser and/or download the desktop app from this page._
+_Postman is a collaborative API platform used by developers to design, build, test, and manage the entire lifecycle of APIs. To use this platform you can visit www.postman.com in your web browser and/or download the desktop app from this page._ _This will be our platform of choice for this project._
 
 ## Base URL
 
