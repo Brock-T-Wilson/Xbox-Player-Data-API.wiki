@@ -49,11 +49,4 @@ The Xbox Player Data API is a mock RESTful service designed to demonstrate how d
 | Authentication | Process of verifying a user or application using an API key. |
 | Rate Limit | Maximum number of API requests allowed in a given time period. |
 | JSON | Lightweight data format used for API responses. | 
-
-http methods (GET, POST, PUT, DELETE)
-
-HTTP-
-REST-
-JSON-
-Gamertag-
-Achievements-
+| RESTful API | Interface that two computer systems use to exchange information securely over the internet. |
