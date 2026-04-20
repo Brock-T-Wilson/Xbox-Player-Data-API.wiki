@@ -1,49 +1,54 @@
-_**Disclaimer**: This is a mock API created for technical writing and portfolio purposes. It does not connect to real Xbox services or any system owned by Microsoft. All endpoints, data, and examples are fictional and are intended to demonstrate API document structure and writing style. Brock Wilson is not affiliated with Microsoft in any capacity._
-# Xbox Player Data API
+#            Xbox Player Data API
 
+
+<img width="227" height="222" alt="XBOX Logo" src="https://github.com/user-attachments/assets/ad44bf96-eb1f-45fa-aa1a-e16a86efed55" />
+
+A RESTful API retrieving Xbox-style player data including:
+
+* Profiles 👤
+* Achievements 🏆
+* Gameplay Statistics 📊
+
+---
 
 ## Table of Contents
-[Overview](#overview)
 
-[Base-URL](#base-url)
+[Getting Started](Getting-Started)
 
-[Authentication](#authentication)
+[Authentication](Authentication)
 
-[Getting-Started](#getting-started)
+[Endpoints](Endpoints)
 
-[Endpoints](#endpoints)
+[Data Models](Data-Models)
 
-[Request-and-Response-Format](#request-and-response-format)
+[Error Handling](Error-Handling)
 
-[Error-Handling](#error-handling)
+[Concepts](Concepts)
 
-[Example-use-case](#example-use-case)
+[Disclaimer](Disclaimer)
 
-[Glossary](#glossary)
+
+
 
 
 ## Overview
 
-The Xbox Player Data API is a mock RESTful service designed to demonstrate how developers can retrieve and work with Xbox user data. This API provides access to player profiles, achievements, and game statistics through structured HTTP requests. This project is intended for technical writing portfolio purposes and showcases clear, organized API documentation, including endpoint descriptions, request and response examples, and error handling. The API follows standard REST conventions, uses JSON for data formatting, and is designed to be easy to understand for both new and experienced deveolopers.
+The Xbox Player Data API is a mock RESTful service designed to demonstrate how developers can retrieve and work with Xbox user data. This API provides access to player profiles, achievements, and game statistics through structured HTTP requests. This project is intended for technical writing portfolio purposes and showcases clear, organized API documentation, including endpoint descriptions, request and response examples, and error handling. The API follows standard REST conventions, uses JSON for data formatting, and is designed to be easy to understand for both new and experienced developers.
 
-## Base URL
-
-## Authentication
-
-## Getting Started
-
-## Endpoints
-
-## Request and Response Format
-
-## Error Handling
-
-## Example Use Case
- 
 ## Glossary
 
-*Here will go a table representing the core pieces of REST API 
-EX: Resources (Users, Achievements, Stats)
+| Term | Definition | 
+|----------|----------|
+| Gamertag | Unique display name of an Xbox player. | 
+| XUID | Xbox User ID - Unique numeric identifier assigned to each player. | 
+| Achievements | Rewards unlocked by completing in-game objectives. |
+| Gamerscore | Numeric value representing a players achievement progress across all games. |
+| Endpoints | A specific API route used to access or modify data. |
+| Request | A call made to the API to retrieve or send data. |
+| Response | Data returned by the API after a request is made. |
+| Authentication | Process of verifying a user or application using an API key. |
+| Rate Limit | Maximum number of API requests allowed in a given time period. |
+| JSON | Lightweight data format used for API responses. | 
 
 http methods (GET, POST, PUT, DELETE)
 
