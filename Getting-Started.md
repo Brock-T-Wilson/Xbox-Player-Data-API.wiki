@@ -1,11 +1,48 @@
-## Getting Started
+# Getting Started
 
-_This guide will help you make your first request to the Xbox Player Data API._
+_Welcome to the Xbox Player Data API. This guide will help you make your first successful request using Postman._
 
 
 ***
 
 
-First Request
+## What does this API do?
+
+_The Xbox Player Data API allows you to retrieve:_
+
+* Player Profiles
+* Achievements
+* Gameplay Statistics
+
+## Postman
+
+_Postman is a collaborative API platform used by developers to design, build, test, and manage the entire lifecycle of APIs. To use this platform you can visit www.postman.com in your web browser and/or download the desktop app from this page._
+
+## Base URL
+
+_All requests start with this base URL:_
+
+`https://api.xboxplayerdata.com/v1`
+
+## Authentication 
+
+_Every request must include an API key using the Authorization header._
+
+**Header Format:**
+
+`Authorization: Bearer YOUR_API_KEY`
+
+## First Request
+
+_Let's test the API by retrieving a player profile._
+
+**Request:** 
+
+`GET /players/Player123`
+
+`Authorization: Bearer YOUR_API_KEY`
+
+
+
 Example Response
 Tools (Postman)
