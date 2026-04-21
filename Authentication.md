@@ -1,5 +1,9 @@
 All requests to the Xbox Player Data API must be authenticated using an API key.
 
+## How to get an API Key?
+
+This API uses a pre-generated development key for testing.
+
 
 The API uses Bearer token authentication.
 Clients must include a valid API key in the Authorization header of every request.
