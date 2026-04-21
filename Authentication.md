@@ -31,13 +31,9 @@ Authorization: Bearer YOUR_API_KEY
 2. Navigate to the Headers tab
 3. Add the following header:
 
-Key
+| Key | Value |
 
-Value
-
-Authorization
-
-Bearer YOUR_API_KEY
+| Authorization | Bearer YOUR_API_KEY |
 
 4. Send the request
 
