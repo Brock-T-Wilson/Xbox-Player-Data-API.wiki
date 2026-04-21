@@ -83,9 +83,3 @@ Example Error Response:
 * Authentication is required for every request
 * There are no unauthenticated endpoints
 * API keys act as the primary access control mechanism
-
-
-
-API Keys
-Headers
-Example Usage
