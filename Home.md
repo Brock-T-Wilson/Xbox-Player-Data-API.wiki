@@ -2,7 +2,8 @@
 
 
 
-<img width="250" height="250" alt="Xbox logo black" src="https://github.com/user-attachments/assets/ac59d0bd-4eef-4ff9-bd67-a1b03d6d58b3" />
+<img width="250" height="250" alt="xbox logo 2" src="https://github.com/user-attachments/assets/8225a86d-d1b5-4227-ae87-cc5777ebff57" />
+
 
 
 
