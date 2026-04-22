@@ -8,6 +8,10 @@ When a request fails, the API returns:
 * A structured JSON error response
 
 
+***
+
+
+
 ## Status Codes
 
 | Code | Meaning | 
