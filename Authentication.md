@@ -1,21 +1,27 @@
-All requests to the Xbox Player Data API must be authenticated using an API key.
+# Authentication 🔐
+
+_All requests to the Xbox Player Data API must be authenticated using an API key._
+
+
+***
+
 
 ## How to get an API Key?
 
-This API uses a pre-generated development key for testing.
+_This API uses a pre-generated development key for testing._
 
 
-The API uses Bearer token authentication.
-Clients must include a valid API key in the Authorization header of every request.
+_The API uses Bearer token authentication._
+_Clients must include a valid API key in the Authorization header of every request._
 
 
-❗ Requests without valid authentication will return 401 Unauthorized.
+_❗ Requests without valid authentication will return 401 Unauthorized._
 
 
 
 ## Authentication Scheme 
 
-Include your API key using the following header format:
+_Include your API key using the following header format:_
 
 Authorization: Bearer YOUR_API_KEY
 
@@ -44,16 +50,17 @@ Authorization: Bearer YOUR_API_KEY
 
 ## Error Handling
 
-401 Unauthorized
-Returned when authentication fails.
+**401 - Unauthorized**
 
-Common causes:
+_Returned when authentication fails._
+
+**Common causes:**
 
 * Missing Authorization header
 * Invalid or expired API key
 * Incorrect format (missing Bearer)
 
-Example Error Response:
+**Example Error Response:**
 
 {
   "error": "Unauthorized",
