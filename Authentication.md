@@ -32,7 +32,9 @@ Authorization: Bearer YOUR_API_KEY
 ## Example Request
 
 GET /players/Player123
+
 Host: api.xboxplayerdata.com
+
 Authorization: Bearer YOUR_API_KEY
 
 ## Using Postman
