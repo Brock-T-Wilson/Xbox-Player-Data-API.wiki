@@ -22,6 +22,8 @@ When a request fails, the API returns:
 
 ## Error Response Format
 
+
+
 {
   "error": "Error type",
   "code": 400,
