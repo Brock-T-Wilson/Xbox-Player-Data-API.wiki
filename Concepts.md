@@ -1,4 +1,4 @@
-## Concepts 💡
+## Concepts 🧠
 
 
 Player Data Types
