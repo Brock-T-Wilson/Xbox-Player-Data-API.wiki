@@ -10,12 +10,14 @@ When a request fails, the API returns:
 
 ## Status Codes
 
-| Code | Meaning |
+| Code | Meaning | 
+|----------|----------|
 | 200 | Success |
 | 400 | Bad Request |
 | 401 | Unauthorized |
 | 404 | Not Found |
-| 500 | Internal Server Error |
+| 500 | Internal Server Error | 
+
 
 
 ## Error Response Format
