@@ -43,8 +43,3 @@ _Let's test the API by retrieving a player profile._
 `GET /players/Player123`
 
 `Authorization: Bearer YOUR_API_KEY`
-
-
-
-Example Response
-Tools (Postman)
