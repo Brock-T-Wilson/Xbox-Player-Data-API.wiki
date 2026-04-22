@@ -1,4 +1,4 @@
-## Error Handling
+## Error Handling ⚠️
 
 The Xbox Player Data API uses standard HTTP status codes to indicate the success or failure of a request.
 
