@@ -10,13 +10,13 @@ All endpoints use the base URL:
 ***
 
 
-## Authentication 🔐
+## Authentication 
 
 All endpoints require an API key:
 
 `Authorization: Bearer YOUR_API_KEY`
 
-## Player Profile 👤
+## Player Profile 
 
 Gamertag
 
@@ -24,7 +24,7 @@ Achievements
 
 Stats
 
-## Achievements 🏆
+## Achievements 
 
 GET Player Achievements
 
@@ -40,7 +40,7 @@ Response:
 http methods (GET, POST, PULL, DELETE)
 
 
-## Player Stats 📊
+## Player Stats 
 
 GET Player Stats
 
@@ -52,13 +52,13 @@ Description: Retrieves gameplay statistics for a player.
 
 Response: 
 
-## Error Response Format ⚠️
+## Error Response Format 
 
 All errors follow a consistent structure:
 
 
 
-## Design Notes 📝
+## Design Notes 
 
 * All timestamps use UTC (ISO 8601 format)
 * Gamertags are case-insensitive
