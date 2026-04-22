@@ -1,7 +1,10 @@
 #            Xbox Player Data API
 
 
-<img width="227" height="222" alt="XBOX Logo" src="https://github.com/user-attachments/assets/ad44bf96-eb1f-45fa-aa1a-e16a86efed55" />
+
+<img width="250" height="250" alt="Xbox logo black" src="https://github.com/user-attachments/assets/ac59d0bd-4eef-4ff9-bd67-a1b03d6d58b3" />
+
+
 
 A RESTful API retrieving Xbox-style player data including:
 
