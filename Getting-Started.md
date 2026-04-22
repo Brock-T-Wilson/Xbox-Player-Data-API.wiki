@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started 🎬
 
 _Welcome to the Xbox Player Data API. This guide will help you make your first successful request using Postman._
 
