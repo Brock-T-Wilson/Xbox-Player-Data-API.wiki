@@ -57,7 +57,7 @@ The request was invalid or malformed.
 **Example:**
 
 
-<img width="533" height="167" alt="400 Bad Request Error" src="https://github.com/user-attachments/assets/89d4a78a-8f01-4f50-88e0-fb65444a7bbd" />
+<img width="538" height="161" alt="Screenshot 2026-04-28 150738" src="https://github.com/user-attachments/assets/3ca01b52-d6f0-4d0a-a1ea-9e2937e136c1" />
 
 
 
@@ -71,11 +71,8 @@ Authentication failed or was not provided.
 
 **Example:**
 
-{
-  "error": "Unauthorized",
-  "code": 401,
-  "message": "Missing or invalid API key."
-}
+<img width="538" height="161" alt="Screenshot 2026-04-28 152008" src="https://github.com/user-attachments/assets/a881196c-d7cf-49d2-8305-31614db3247a" />
+
 
 
 404 - Not Found
