@@ -1,10 +1,11 @@
 ## Error Handling ⚠️
 
-The Xbox Player Data API uses standard HTTP status codes to indicate the success or failure of a request.
+_The Xbox Player Data API uses standard HTTP status codes to indicate the success or failure of a request._
 
-When a request fails, the API returns:
+_When a request fails, the API returns:_
 
 * An appropriate HTTP status code
+
 * A structured JSON error response
 
 
@@ -26,29 +27,30 @@ When a request fails, the API returns:
 
 ## Error Response Format
 
+_This is the standard format for all error responses returned by the API._
 
+<img width="538" height="161" alt="Screenshot 2026-04-28 153759" src="https://github.com/user-attachments/assets/4b4ae41a-f9c8-4f72-a2b1-1bf9645b84b1" />
 
-{
-  "error": "Error type",
-  "code": 400,
-  "message": "Detailed explanation of the error."
-}
 
 
 ## Error Types
 
-200 OK - Success
+**200 OK - Success**
 
-Player profile retrieved successfully.
+_Player profile retrieved successfully._
 
 **Example:**
 
 <img width="538" height="161" alt="200 OK Success Error " src="https://github.com/user-attachments/assets/06350aac-1d63-4a17-90b3-4ac090b6663b" />
 
 
-400 - Bad Request
+***
 
-The request was invalid or malformed.
+
+
+**400 - Bad Request**
+
+_The request was invalid or malformed._
 
 * Missing required parameters 
 * Incorrect request format 
@@ -60,10 +62,12 @@ The request was invalid or malformed.
 <img width="538" height="161" alt="Screenshot 2026-04-28 150738" src="https://github.com/user-attachments/assets/3ca01b52-d6f0-4d0a-a1ea-9e2937e136c1" />
 
 
+***
 
-401 - Unauthorized
 
-Authentication failed or was not provided.
+**401 - Unauthorized**
+
+_Authentication failed or was not provided._
 
 * Missing Authorization Header
 * Invalid API Key
@@ -74,41 +78,43 @@ Authentication failed or was not provided.
 <img width="538" height="161" alt="Screenshot 2026-04-28 152008" src="https://github.com/user-attachments/assets/a881196c-d7cf-49d2-8305-31614db3247a" />
 
 
+***
 
-404 - Not Found
 
-The requested resource does not exist.
+**404 - Not Found**
+
+_The requested resource does not exist._
 
 * Gamertag not found
 * Incorrect endpoint
 
 **Example:**
 
-{
-  "error": "Not Found",
-  "code": 404,
-  "message": "Player not found."
-}
+
+<img width="538" height="161" alt="Screenshot 2026-04-28 152151" src="https://github.com/user-attachments/assets/58f5b75e-1a4d-4bb5-a204-47f867f48f98" />
+
+
+***
 
 
 
-500 - Internal Server Error
+**500 - Internal Server Error**
 
-An unexpected error occurred on the server.
+_An unexpected error occurred on the server._
 
 **Example:**
 
-{
-  "error": "Internal Server Error",
-  "code": 500,
-  "message": "An unexpected error occurred."
-}
 
+
+<img width="538" height="161" alt="Screenshot 2026-04-28 152341" src="https://github.com/user-attachments/assets/0bf54918-66b5-426d-ab15-09aa3b018364" />
+
+
+***
 
 
 ## How to handle errors
 
-When working with the API:
+_When working with the API:_
 
 1. Check the status code
 2. Read the error message
@@ -129,3 +135,5 @@ When working with the API:
 * All error responses are returned in JSON format
 * Error messages are designed to be human-readable
 * Status codes follow standard HTTP conventions
+
+***
