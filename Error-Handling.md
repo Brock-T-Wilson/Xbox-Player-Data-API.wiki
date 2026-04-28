@@ -37,6 +37,15 @@ When a request fails, the API returns:
 
 ## Error Types
 
+200 OK - Success
+
+Player profile retrieved successfully.
+
+**Example:**
+
+<img width="538" height="161" alt="200 OK Success Error " src="https://github.com/user-attachments/assets/06350aac-1d63-4a17-90b3-4ac090b6663b" />
+
+
 400 - Bad Request
 
 The request was invalid or malformed.
@@ -45,13 +54,10 @@ The request was invalid or malformed.
 * Incorrect request format 
 * Invalid data types
 
-Example:
+**Example:**
 
-{
-  "error": "Bad Request",
-  "code": 400,
-  "message": "Missing required parameter: gamertag."
-}
+
+<img width="533" height="167" alt="400 Bad Request Error" src="https://github.com/user-attachments/assets/89d4a78a-8f01-4f50-88e0-fb65444a7bbd" />
 
 
 
@@ -63,7 +69,7 @@ Authentication failed or was not provided.
 * Invalid API Key
 * Incorrect Bearer Format
 
-Example:
+**Example:**
 
 {
   "error": "Unauthorized",
@@ -79,7 +85,7 @@ The requested resource does not exist.
 * Gamertag not found
 * Incorrect endpoint
 
-Example:
+**Example:**
 
 {
   "error": "Not Found",
@@ -93,7 +99,7 @@ Example:
 
 An unexpected error occurred on the server.
 
-Example:
+**Example:**
 
 {
   "error": "Internal Server Error",
