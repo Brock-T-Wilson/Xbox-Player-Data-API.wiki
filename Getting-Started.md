@@ -24,7 +24,7 @@ _Postman is a collaborative API platform used by developers to design, build, te
 
 _All requests start with this base URL:_
 
-`https://api.xboxplayerdata.com/v1`
+`https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io`
 
 ## Authentication 
 
