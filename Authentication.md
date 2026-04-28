@@ -31,11 +31,11 @@ Authorization: Bearer YOUR_API_KEY
 
 ## Example Request
 
-GET /players/Player123
+`GET /players/Player123`
 
-Host: api.xboxplayerdata.com
+`Host: https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io`
 
-Authorization: Bearer YOUR_API_KEY
+`Authorization: Bearer YOUR_API_KEY`
 
 ## Using Postman
 
