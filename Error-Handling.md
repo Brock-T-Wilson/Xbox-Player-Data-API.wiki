@@ -112,6 +112,7 @@ _An unexpected error occurred on the server._
 ***
 
 
+
 ## How to handle errors
 
 _When working with the API:_
@@ -127,6 +128,10 @@ _When working with the API:_
 * Ensure authentication is included
 * Handle errors gracefully in your application
 * Log error responses for debugging
+
+## Testing Error Responses
+
+_This mock API allows simulation of success and error responses using custom headers, enabling developers to test different scenarios without a live backend._
 
 
 
