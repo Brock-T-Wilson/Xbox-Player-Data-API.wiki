@@ -133,6 +133,12 @@ _The mock server will return the corresponding response example for that status 
 
 **Example:**
 
+<img width="538" height="161" alt="Screenshot 2026-04-30 133225" src="https://github.com/user-attachments/assets/3082c9bb-7955-430f-a9a2-dea7455d65f2" />
+
+
+**Response:**
+
+<img width="538" height="161" alt="Screenshot 2026-04-30 133138" src="https://github.com/user-attachments/assets/bcf7374d-d872-4c85-ae14-61e2cf9c577d" />
 
 
 ## Best Practices
