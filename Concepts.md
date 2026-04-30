@@ -14,7 +14,7 @@ _The API follows a request-response model._
 
 **Example Flow:**
 
-Client ➡️ API ➡️ Response
+Client → API → Response
 
 
 ## HTTP Methods
@@ -39,8 +39,8 @@ _An endpoint is a specific path used to access data._
 
 `/players/{gamertag}`
 
-* /players ➡️ resource
-* {gamertag} ➡️ parameter
+* /players → resource
+* {gamertag} → parameter
 
 
 ## Path Parameters
