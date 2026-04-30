@@ -42,7 +42,7 @@ _This is the standard format for all error responses returned by the API._
 
 
 
-## Error Types
+## Code Types
 
 **200 OK - Success**
 
