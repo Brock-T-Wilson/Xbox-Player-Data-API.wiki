@@ -2,8 +2,15 @@
 
 _All requests to the Xbox Player Data API must be authenticated using an API key._
 
+_This mock API uses Bearer token authentication. Clients must include a valid API key in the "Authorization" header._
 
 ***
+
+## Requirements
+
+* All endpoints require authentication
+* API keys must be passed using the Bearer authentication scheme
+* Requests without valid authentication will return "401 Unauthorized"
 
 ## API Key
 
@@ -23,7 +30,9 @@ _This API uses a mock API key for testing purposes._
 
 _Include your API key using the following header format:_
 
-`Authorization: Bearer {{apiKey}}`
+| Header | Value |
+|----------|----------|
+| Authorization | Bearer {{apiKey}} |
 
 * `Authorization` — standard HTTP header
 * `Bearer` — authentication scheme
@@ -31,22 +40,20 @@ _Include your API key using the following header format:_
 
 ## Example Request
 
-`GET /players/Player123`
-
-`Host: https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io`
+`GET {{baseUrl}}/players/Player123`
 
 `Authorization: Bearer {{apiKey}}`
 
 ## Using Postman
 
-1. Open your request
-2. Navigate to the Headers tab
-3. Add the following header:
+1. Open your Postman collection
+2. Go to the Environment Settings
+3. Add the following variables:
 
-| Key | Value | 
+| Variable | Value | 
 |----------|----------|
-| Authorization | Bearer YOUR_API_KEY | 
-
+| baseUrl | https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io | 
+| apiKey | demo-key-123 |
 
 4. Send the request
 
@@ -85,11 +92,6 @@ _Returned when authentication fails._
 3. If valid → request is processed
 4. If invalid → 401 Unauthorized is returned
 
-## Requirements
-
-* All endpoints require authentication
-* API keys must be passed using the Bearer scheme
-* Unauthorized requests will not be processed
 
 
 ## Notes
