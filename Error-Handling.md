@@ -126,7 +126,7 @@ _An unexpected error occurred on the server._
 
 _This mock API allows simulation of success and error responses using custom headers, enabling developers to test different scenarios without a live backend._
 
-**How It Works**
+**How It Works:**
 
 _Include the following header in your request:_
 
@@ -161,5 +161,22 @@ _The mock server will return the corresponding response example for that status 
 * All error responses are returned in JSON format
 * Error messages are designed to be human-readable
 * Status codes follow standard HTTP conventions
+* The `x-mock-response-code` header overrides the default response
+* The request URL must exactly match a saved request in the collection
+* If no match is found, a `404 mockRequestNotFoundError` will be returned
+* All responses are based on saved examples in the collection
+
+## Common Issues
+
+**Receiving 404 Not Found instead of expected response:**
+
+* Ensure the request path matches exactly (including casing)
+* Verify the request exists in the collection
+* Confirm the correct HTTP method (GET)
+
+**Header not working:**
+
+* Make sure the header name is exactly: `x-mock-response-code`
+* Ensure the header is enabled (checkbox checked in Postman)
 
 ***
