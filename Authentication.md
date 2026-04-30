@@ -116,12 +116,6 @@ _Indicates that authentication is missing or improperly formatted._
 
 <img width="538" height="161" alt="401 Unauthorized Player Profile" src="https://github.com/user-attachments/assets/f72ef78a-1f5b-49fd-9865-8eedbe106553" />
 
-## Security Best Practices
-
-* Keep your API key private
-* Do not expose keys in public repositories
-* Do not embed keys in client-side applications
-* Rotate or regenerate keys if compromised
 
 ## Authentication Flow
 
@@ -131,13 +125,18 @@ _Indicates that authentication is missing or improperly formatted._
 4. If invalid → 401 Unauthorized is returned
 
 
-
 ## Notes
 
 * Authentication is expected for every request
 * All endpoints are designed to require authentication
 * API keys act as the primary access control mechanism
 
+## Security Best Practices
+
+* Keep your API key private
+* Do not expose keys in public repositories
+* Do not embed keys in client-side applications
+* Rotate or regenerate keys if compromised
 
 
 ## Mock API Behavior
