@@ -99,8 +99,8 @@ _Let's test the API by retrieving a player profile._
 
 ## Next Steps
 
-* Review available endpoints in the Endpoints section
-* Learn about error handling in Error Handling
-* Test different responses using Testing Error Responses
+* Review available endpoints in the [Endpoints](Endpoints) section
+* Learn about error handling in [Error Handling](Error-Handling)
+* Test different responses using [Testing Error Responses](testing-error-responses)
 
 
