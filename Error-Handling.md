@@ -37,7 +37,8 @@ _When working with the API:_
 
 _This is the standard format for all error responses returned by the API._
 
-<img width="538" height="161" alt="Screenshot 2026-04-28 153759" src="https://github.com/user-attachments/assets/4b4ae41a-f9c8-4f72-a2b1-1bf9645b84b1" />
+
+<img width="538" height="161" alt="Format Player Profile" src="https://github.com/user-attachments/assets/756d30eb-4fd5-40ca-818a-7a00fa3fb1b9" />
 
 
 
@@ -49,7 +50,8 @@ _Player profile retrieved successfully._
 
 **Example:**
 
-<img width="538" height="161" alt="200 OK Success Error " src="https://github.com/user-attachments/assets/06350aac-1d63-4a17-90b3-4ac090b6663b" />
+
+<img width="538" height="161" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/6e63ceaa-0d01-4c78-bef1-64b38d0a5136" />
 
 
 ***
@@ -66,8 +68,9 @@ _The request was invalid or malformed._
 
 **Example:**
 
+<img width="538" height="161" alt="400 Bad Request Player Profile" src="https://github.com/user-attachments/assets/baf61af1-0cd6-463d-9598-813d7bb357ee" />
 
-<img width="538" height="161" alt="Screenshot 2026-04-28 150738" src="https://github.com/user-attachments/assets/3ca01b52-d6f0-4d0a-a1ea-9e2937e136c1" />
+
 
 
 ***
@@ -83,7 +86,8 @@ _Authentication failed or was not provided._
 
 **Example:**
 
-<img width="538" height="161" alt="Screenshot 2026-04-28 152008" src="https://github.com/user-attachments/assets/a881196c-d7cf-49d2-8305-31614db3247a" />
+<img width="538" height="161" alt="401 Unauthorized Player Profile" src="https://github.com/user-attachments/assets/0d12cb89-f230-4971-98d2-8acb085a664b" />
+
 
 
 ***
@@ -99,7 +103,7 @@ _The requested resource does not exist._
 **Example:**
 
 
-<img width="538" height="161" alt="Screenshot 2026-04-28 152151" src="https://github.com/user-attachments/assets/58f5b75e-1a4d-4bb5-a204-47f867f48f98" />
+<img width="538" height="161" alt="404 Not Found Player Profile" src="https://github.com/user-attachments/assets/72668e9c-60c5-4541-9701-70407cd6f37d" />
 
 
 ***
@@ -112,9 +116,8 @@ _An unexpected error occurred on the server._
 
 **Example:**
 
+<img width="538" height="161" alt="500 Internal Server Error Player Profile" src="https://github.com/user-attachments/assets/1730de74-9b48-402b-8424-b21141377fe1" />
 
-
-<img width="538" height="161" alt="Screenshot 2026-04-28 152341" src="https://github.com/user-attachments/assets/0bf54918-66b5-426d-ab15-09aa3b018364" />
 
 
 ***
@@ -127,7 +130,9 @@ _This mock API allows simulation of success and error responses using custom hea
 
 _Include the following header in your request:_
 
-`x-mock-response-code: <status_code>`
+| Key | Value |
+|----------|----------|
+| x-mock-response-code | <status_code> |
 
 _The mock server will return the corresponding response example for that status code._
 
