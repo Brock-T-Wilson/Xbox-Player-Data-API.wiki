@@ -24,6 +24,14 @@ _When a request fails, the API returns:_
 | 500 | Internal Server Error | 
 
 
+## How to handle errors
+
+_When working with the API:_
+
+1. Check the status code
+2. Read the error message
+3. Fix the request and retry
+
 
 ## Error Response Format
 
@@ -111,15 +119,20 @@ _An unexpected error occurred on the server._
 
 ***
 
+## Testing Error Responses
 
+_This mock API allows simulation of success and error responses using custom headers, enabling developers to test different scenarios without a live backend._
 
-## How to handle errors
+**How It Works**
 
-_When working with the API:_
+_Include the following header in your request:_
 
-1. Check the status code
-2. Read the error message
-3. Fix the request and retry
+`x-mock-response-code: <status_code>`
+
+_The mock server will return the corresponding response example for that status code._
+
+**Example:**
+
 
 
 ## Best Practices
@@ -129,9 +142,6 @@ _When working with the API:_
 * Handle errors gracefully in your application
 * Log error responses for debugging
 
-## Testing Error Responses
-
-_This mock API allows simulation of success and error responses using custom headers, enabling developers to test different scenarios without a live backend._
 
 
 
