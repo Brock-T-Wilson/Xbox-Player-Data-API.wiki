@@ -101,6 +101,6 @@ _Let's test the API by retrieving a player profile._
 
 * Review available endpoints in the [Endpoints](Endpoints) section
 * Learn about error handling in [Error Handling](Error-Handling)
-* Test different responses using [Testing Error Responses](testing-error-responses)
+* Test different responses using [Testing-Error-Responses](testing-error-responses)
 
 
