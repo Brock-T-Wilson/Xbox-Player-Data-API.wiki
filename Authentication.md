@@ -5,17 +5,17 @@ _All requests to the Xbox Player Data API must be authenticated using an API key
 
 ***
 
+## API Key
 
-## How to get an API Key?
+_This API uses a mock API key for testing purposes._
 
-_This API uses a pre-generated development key for testing._
+**In Postman, the API key is stored as an environment variable:**
 
+| Variable | Value |
+|----------|----------|
+| apiKey | demo-key-123 |
 
-_The API uses Bearer token authentication._
-_Clients must include a valid API key in the Authorization header of every request._
-
-
-_❗ Requests without valid authentication will return 401 Unauthorized._
+⚠️ _Note: This is a mock API. Authentication is included for realism, but the API key is not validated automatically._
 
 
 
@@ -23,11 +23,11 @@ _❗ Requests without valid authentication will return 401 Unauthorized._
 
 _Include your API key using the following header format:_
 
-Authorization: Bearer YOUR_API_KEY
+`Authorization: Bearer {{apiKey}}`
 
-* Authorization — standard HTTP header
-* Bearer — authentication scheme
-* YOUR_API_KEY — your unique API credential
+* `Authorization` — standard HTTP header
+* `Bearer` — authentication scheme
+* `{{apiKey}}` — your unique API credential
 
 ## Example Request
 
@@ -35,7 +35,7 @@ Authorization: Bearer YOUR_API_KEY
 
 `Host: https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io`
 
-`Authorization: Bearer YOUR_API_KEY`
+`Authorization: Bearer {{apiKey}}`
 
 ## Using Postman
 
