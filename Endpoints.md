@@ -48,7 +48,7 @@ Retrieves profile information for a specific player.
 
 **200 OK Response:**
 
-<img width="538" height="161" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/ee727eed-14cc-467a-9688-0e23daa25d4f" />
+<img width="538" height="200" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/ee727eed-14cc-467a-9688-0e23daa25d4f" />
 
 **Error Responses:**
 
@@ -78,6 +78,45 @@ _Returns gameplay statistics for a specific player._
 `GET {{baseUrl}}/players/Player123/stats`
 
 `Authorization: Bearer {{apiKey}}`
+
+**200 OK Response:**
+
+
+
+<img width="538" height="200" alt="200 OK Player Stats" src="https://github.com/user-attachments/assets/fa137338-cc35-4d17-acac-b6aeb7452aa5" />
+
+
+**Error Responses:**
+
+| Code | Meaning |
+|----------|----------|
+| 200 | Success |
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+
+See [Error Handling](Error-Handling)
+
+## Get Player Achievements
+
+| Method | Endpoint |
+|----------|----------|
+| GET | /players/{gamertag}/achievements |
+
+**Description:**
+
+Returns achievements for a specific player.
+
+**Example Request:**
+
+`GET {{baseUrl}}/players/Player123/achievements`
+
+`Authorization: Bearer {{apiKey}}`
+
+**200 OK Response:**
+
+<img width="538" height="250" alt="200 OK Player Achievements" src="https://github.com/user-attachments/assets/e3e67e62-8ac1-4bb4-9ceb-347c9a0fdc62" />
 
 
 
