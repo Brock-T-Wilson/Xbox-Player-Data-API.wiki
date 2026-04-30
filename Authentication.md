@@ -46,16 +46,52 @@ _Include your API key using the following header format:_
 
 ## Using Postman
 
-1. Open your Postman collection
-2. Go to the Environment Settings
-3. Add the following variables:
+**Open the Collection:**
+
+1. Open the Xbox Player Data API collection in Postman.
+
+**Create an Environment:**
+
+2. Go to the Environment Settings and create a new environment and add the following variables:
 
 | Variable | Value | 
 |----------|----------|
 | baseUrl | https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io | 
 | apiKey | demo-key-123 |
 
-4. Send the request
+**Select the Environment:**
+
+3. Select your environment from the dropdown in the top-right corner of Postman.
+
+**Configure Authentication:**
+
+4. Set authentication at the collection level:
+* Go to the collection
+* Open the Authorization tab
+* Set Auth Type to `Bearer Token`
+* Set the token to `{{apiKey}}`
+
+_All request will now automatically include the API key._
+
+**Send a Request:**
+
+5. Open any request (e.g., Get Player Profile) and use:
+
+`GET {{baseUrl}}/players/Player123`
+
+Click Send to view the response.
+
+**Testing Error Responses:**
+
+6. You can simulate different responses using mock headers:
+
+| Status | Header |
+|----------|----------|
+| 200 | x-mock-response-code: 200 |
+| 400 | x-mock-response-code: 400 |
+| 401 | x-mock-response-code: 401 |
+| 404 | x-mock-response-code: 404 |
+| 500 | x-mock-response-code: 500 |
 
 
 ## Error Handling
