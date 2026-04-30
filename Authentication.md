@@ -99,3 +99,15 @@ _Returned when authentication fails._
 * Authentication is required for every request
 * There are no unauthenticated endpoints
 * API keys act as the primary access control mechanism
+
+
+
+## Mock API Behavior
+
+_This API is powered by a Postman mock server._
+
+* The API key is included for realistic documentation
+* Authentication is not enforced automatically
+* Any API key value can be used for testing
+
+
