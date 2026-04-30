@@ -1,6 +1,6 @@
 # Getting Started 🎬
 
-_Welcome to the Xbox Player Data API. This guide will help you make your first successful request using Postman._
+_Welcome to the Xbox Player Data API. This API provides access to Xbox-style player data including profiles, achievements, and gameplay statistics using Postman._
 
 
 ***
