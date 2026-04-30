@@ -63,34 +63,23 @@ Retrieves profile information for a specific player.
 See [Error Handling](Error-Handling).
 
 
+## Get Player Stats
 
-## Achievements 
+| Method | Endpoint |
+|----------|----------|
+| GET | /players/{gamertag}/stats |
 
-GET Player Achievements
+**Description:**
 
-Method: GET
+_Returns gameplay statistics for a specific player._
 
-Endpoint: /players/{gamertag}/achievements
+**Example Request:**
 
-Description: Returns all achievements for a player.
+`GET {{baseUrl}}/players/Player123/stats`
 
-Response: 
-
-
-http methods (GET, POST, PULL, DELETE)
+`Authorization: Bearer {{apiKey}}`
 
 
-## Player Stats 
-
-GET Player Stats
-
-Method: GET
-
-Endpoint: /players/{gamertag}/stats
-
-Description: Retrieves gameplay statistics for a player. 
-
-Response: 
 
 ## Error Response Format 
 
