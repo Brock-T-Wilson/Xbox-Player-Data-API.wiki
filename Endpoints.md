@@ -38,7 +38,7 @@ _All requests include the following header:_
 
 **Description:**
 
-Retrieves profile information for a specific player.
+_Retrieves profile information for a specific player._
 
 **Example Request:**
 
@@ -104,7 +104,7 @@ See [Error Handling](Error-Handling)
 
 **Description:**
 
-Returns achievements for a specific player.
+_Returns achievements for a specific player._
 
 **Example Request:**
 
