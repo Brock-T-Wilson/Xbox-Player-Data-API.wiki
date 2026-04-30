@@ -62,21 +62,21 @@ _Include your API key using the following header format:_
 
 **401 - Unauthorized**
 
-_Returned when authentication fails._
+_Indicates that authentication is missing or improperly formatted._
+
+⚠️ _Note: This is a mock API. The 401 response is simulated and not automatically enforced._
+
 
 **Common causes:**
 
-* Missing Authorization header
-* Invalid or expired API key
-* Incorrect format (missing Bearer)
+* Missing `Authorization` header
+* Incorrect header format (missing `Bearer`)
+* Invalid API key (simulated for documentation purposes)
+
 
 **Example Error Response:**
 
-{
-  "error": "Unauthorized",
-  "code": 401,
-  "message": "Missing or invalid API key."
-}
+<img width="538" height="161" alt="401 Unauthorized Player Profile" src="https://github.com/user-attachments/assets/f72ef78a-1f5b-49fd-9865-8eedbe106553" />
 
 ## Security Best Practices
 
