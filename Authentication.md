@@ -6,7 +6,24 @@ _This mock API uses Bearer token authentication. Clients must include a valid AP
 
 ***
 
-## Requirements
+## How Authentication Works
+
+_This API uses Bearer Token authentication to authorize requests._
+
+_Clients must include an API key in the_ `Authorization` _header of each request:_
+
+`Authorization: Bearer {{apiKey}}`
+
+When a request is sent:
+
+1. The API receives the request with the Authorization header.
+2. The API would validate the API key (in a production environment).
+3. If valid  the request is processed.
+4. If missing or invalid  a `401 Unauthorized` response is returned.
+
+## Prerequisites
+
+_Make sure your Postman environment is configured before sending requests._
 
 * All endpoints require authentication
 * API keys must be passed using the Bearer authentication scheme
