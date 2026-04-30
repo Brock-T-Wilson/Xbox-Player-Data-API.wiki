@@ -94,12 +94,12 @@ See [Error Handling](Error-Handling) for details.
 
 
 
-## Design Notes 
+## API Design Notes 
 
 * All timestamps use UTC (ISO 8601 format)
 * Gamertags are case-insensitive
 * XUID is the internal unique identifier
-* All endpoints require authentication
+* All endpoints are designed to require authentication
 
 
 
