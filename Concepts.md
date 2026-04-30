@@ -59,7 +59,7 @@ _All requests require authentication using an API key._
 * Sent in the Authorization header
 * Uses the Bearer token format
 
-`Authorization: Bearer YOUR_API_KEY`
+`Authorization: Bearer {{apiKey}}`
 
 _For full details, see [Authentication](Authentication)_
 
