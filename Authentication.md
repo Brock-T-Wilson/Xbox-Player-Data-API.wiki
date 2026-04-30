@@ -46,26 +46,26 @@ _Include your API key using the following header format:_
 
 ## Using Postman
 
-**Open the Collection:**
+**1. Open the Collection:**
 
-1. Open the Xbox Player Data API collection in Postman.
+Open the Xbox Player Data API collection in Postman.
 
-**Create an Environment:**
+**2. Create an Environment:**
 
-2. Go to the Environment Settings and create a new environment and add the following variables:
+Go to the Environment Settings and create a new environment and add the following variables:
 
 | Variable | Value | 
 |----------|----------|
 | baseUrl | https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io | 
 | apiKey | demo-key-123 |
 
-**Select the Environment:**
+**3. Select the Environment:**
 
-3. Select your environment from the dropdown in the top-right corner of Postman.
+Select your environment from the dropdown in the top-right corner of Postman.
 
-**Configure Authentication:**
+**4. Configure Authentication:**
 
-4. Set authentication at the collection level:
+Set authentication at the collection level:
 * Go to the collection
 * Open the Authorization tab
 * Set Auth Type to `Bearer Token`
@@ -73,17 +73,19 @@ _Include your API key using the following header format:_
 
 _All request will now automatically include the API key._
 
-**Send a Request:**
+**5. Send a Request:**
 
-5. Open any request (e.g., Get Player Profile) and use:
+Open any request (e.g., Get Player Profile) and use:
 
 `GET {{baseUrl}}/players/Player123`
 
 Click Send to view the response.
 
-**Testing Error Responses:**
+⚠️ _Note: Responses will appear in the lower panel, including status code, response body, and response time._
 
-6. You can simulate different responses using mock headers:
+**6. Testing Error Responses:**
+
+You can simulate different responses using mock headers:
 
 | Status | Header |
 |----------|----------|
@@ -124,7 +126,7 @@ _Indicates that authentication is missing or improperly formatted._
 ## Authentication Flow
 
 1. Client sends request with Authorization header
-2. Server validates the API key
+2. The server would validate the API key
 3. If valid → request is processed
 4. If invalid → 401 Unauthorized is returned
 
@@ -132,8 +134,8 @@ _Indicates that authentication is missing or improperly formatted._
 
 ## Notes
 
-* Authentication is required for every request
-* There are no unauthenticated endpoints
+* Authentication is expected for every request
+* All endpoints are designed to require authentication
 * API keys act as the primary access control mechanism
 
 
