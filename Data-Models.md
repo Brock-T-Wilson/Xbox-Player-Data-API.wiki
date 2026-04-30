@@ -24,6 +24,22 @@ _Represents a player profile._
 | ProfilePicture | String | URL to Player Avatar |
 
 
+## Player Stats Model
+
+_Represents player gameplay statistics._
+
+
+**Properties:**
+
+| Field | Type | Description |
+|----------|----------|----------|
+| GamesPlayed | Integer | Total Number of Games Played |
+| Wins | Integer | Total Wins |
+| Losses | Integer | Total Losses |
+| WinRate | Number | Win Percentage |
+| TotalPlaytimeHours | Integer | Total Hours Played |
+
+
 ## Achievement Model
 
 _Represents an in-game achievement._
@@ -40,20 +56,7 @@ _Represents an in-game achievement._
 | Unlocked | Boolean | Whether the Achievement is Unlocked |
 | UnlockedAt | String (date-time) | Timestamp of Unlock |
 
-## Stats Model
 
-_Represents player gameplay statistics._
-
-
-**Properties:**
-
-| Field | Type | Description |
-|----------|----------|----------|
-| GamesPlayed | Integer | Total Number of Games Played |
-| Wins | Integer | Total Wins |
-| Losses | Integer | Total Losses |
-| WinRate | Number | Win Percentage |
-| TotalPlaytimeHours | Integer | Total Hours Played |
 
 
 ## Error Model 
