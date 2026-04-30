@@ -29,6 +29,38 @@ _All requests include the following header:_
 
 ***
 
+## Search Players
+
+| Method | Endpoint |
+|----------|----------|
+| GET | /players?gamertag={gamertag} |
+
+**Description:**
+
+_Searches for players by gamertag._
+
+**Example Request:**
+
+`GET {{baseUrl}}/players?gamertag=Player123`
+
+`Authorization: Bearer {{apiKey}}`
+
+**200 OK Response:**
+
+
+<img width="538" height="200" alt="200 OK Search Players" src="https://github.com/user-attachments/assets/1c61d1eb-f35a-4c26-8538-fa7d52a3c7db" />
+
+**Error Responses:**
+
+| Code | Meaning |
+|----------|----------|
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+
+See [Error Handling](Error-Handling).
+
 
 ## Get Player Profile
 
@@ -131,11 +163,3 @@ See [Error Handling](Error-Handling).
 
 All errors follow a consistent structure:
 
-
-
-## Design Notes 
-
-* All timestamps use UTC (ISO 8601 format)
-* Gamertags are case-insensitive
-* XUID is the internal unique identifier
-* All endpoints require authentication
