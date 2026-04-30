@@ -161,5 +161,7 @@ See [Error Handling](Error-Handling).
 
 ## Error Response Format 
 
-All errors follow a consistent structure:
+_All error responses follow a consistent JSON structure:_ 
+
+
 
