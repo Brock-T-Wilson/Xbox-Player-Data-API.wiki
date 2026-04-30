@@ -5,6 +5,29 @@ _Welcome to the Xbox Player Data API. This guide will help you make your first s
 
 ***
 
+## Prerequisites
+
+**Before using this API, ensure you have:**
+
+* A Postman account (or API client of your choice)
+* The Postman application installed or access to the web version
+* Basic understanding of REST APIs and HTTP requests
+
+## Environment Setup
+
+_This project uses environment variables for easier request management._
+
+**Create a new environment and add:**
+
+| Variable | Value |
+|----------|----------|
+| baseUrl | https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io |
+| apiKey | demo-key-123 |
+
+**Select the environment:**
+
+Make sure your environment is selected in the top right of Postman before sending requests.
+
 
 ## What does this API do?
 
@@ -49,6 +72,17 @@ apiKey = demo-key-123
 
 ⚠️ _Note: Since this is a mock API, the API key is not validated. Any value can be used for testing purposes._
 
+## How to Send a Request
+
+**Sending Requests:**
+
+1. Open a request in collection
+2. Ensure the correct environment is selected
+3. Click Send
+4. View the response in the response panel
+
+_All requests are sent using the configured baseUrl and authentication settings._
+
 ## First Request
 
 _Let's test the API by retrieving a player profile._
@@ -62,5 +96,11 @@ _Let's test the API by retrieving a player profile._
 *Example Response: (200 OK)*
 
 <img width="538" height="161" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/dff25114-c870-4d3c-9b6c-c97d3438c214" />
+
+## Next Steps
+
+* Review available endpoints in the Endpoints section
+* Learn about error handling in Error Handling
+* Test different responses using Testing Error Responses
 
 
