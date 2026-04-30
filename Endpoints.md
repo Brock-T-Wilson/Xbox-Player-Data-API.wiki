@@ -54,7 +54,6 @@ Retrieves profile information for a specific player.
 
 | Code | Meaning |
 |----------|----------|
-| 200 | Success |
 | 400 | Bad Request |
 | 401 | Unauthorized |
 | 404 | Not Found |
@@ -90,7 +89,6 @@ _Returns gameplay statistics for a specific player._
 
 | Code | Meaning |
 |----------|----------|
-| 200 | Success |
 | 400 | Bad Request |
 | 401 | Unauthorized |
 | 404 | Not Found |
@@ -118,7 +116,16 @@ Returns achievements for a specific player.
 
 <img width="538" height="250" alt="200 OK Player Achievements" src="https://github.com/user-attachments/assets/e3e67e62-8ac1-4bb4-9ceb-347c9a0fdc62" />
 
+**Error Response:**
 
+| Code | Meaning |
+|----------|----------|
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+
+See [Error Handling](Error-Handling).
 
 ## Error Response Format 
 
