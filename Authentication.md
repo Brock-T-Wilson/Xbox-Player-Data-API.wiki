@@ -18,8 +18,8 @@ When a request is sent:
 
 1. The API receives the request with the Authorization header.
 2. The API would validate the API key (in a production environment).
-3. If valid  the request is processed.
-4. If missing or invalid  a `401 Unauthorized` response is returned.
+3. If valid → the request is processed.
+4. If missing or invalid → a `401 Unauthorized` response is returned.
 
 ## Prerequisites
 
