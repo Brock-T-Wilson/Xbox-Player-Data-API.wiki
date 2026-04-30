@@ -5,28 +5,11 @@ _Welcome to the Xbox Player Data API. This guide will help you make your first s
 
 ***
 
-## Prerequisites
+## What is Postman?  
+<img width="250" height="97" alt="Postman LOGO" src="https://github.com/user-attachments/assets/917e04d4-0c05-4d8e-bf93-42e4f0ccb48f" />
 
-**Before using this API, ensure you have:**
 
-* A Postman account (or API client of your choice)
-* The Postman application installed or access to the web version
-* Basic understanding of REST APIs and HTTP requests
-
-## Environment Setup
-
-_This project uses environment variables for easier request management._
-
-**Create a new environment and add:**
-
-| Variable | Value |
-|----------|----------|
-| baseUrl | https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io |
-| apiKey | demo-key-123 |
-
-**Select the environment:**
-
-Make sure your environment is selected in the top right of Postman before sending requests.
+_Postman is a collaborative API platform used by developers to design, build, test, and manage the entire lifecycle of APIs. To use this platform you can visit www.postman.com in your web browser and/or download the desktop app from this page._ _This will be our platform of choice for this project._
 
 
 ## What does this API do?
@@ -36,12 +19,6 @@ _The Xbox Player Data API allows you to retrieve:_
 * Player Profiles
 * Achievements
 * Gameplay Statistics
-
-## What is Postman?  
-<img width="250" height="97" alt="Postman LOGO" src="https://github.com/user-attachments/assets/917e04d4-0c05-4d8e-bf93-42e4f0ccb48f" />
-
-
-_Postman is a collaborative API platform used by developers to design, build, test, and manage the entire lifecycle of APIs. To use this platform you can visit www.postman.com in your web browser and/or download the desktop app from this page._ _This will be our platform of choice for this project._
 
 ## Base URL
 
@@ -71,6 +48,31 @@ _This API uses Bearer Token authentication._
 apiKey = demo-key-123
 
 ⚠️ _Note: Since this is a mock API, the API key is not validated. Any value can be used for testing purposes._
+
+## Prerequisites
+
+**Before using this API, ensure you have:**
+
+* A Postman account (or API client of your choice)
+* The Postman application installed or access to the web version
+* Basic understanding of REST APIs and HTTP requests
+
+## Environment Setup
+
+_This project uses environment variables for easier request management._
+
+**Create a new environment and add:**
+
+| Variable | Value |
+|----------|----------|
+| baseUrl | https://c6ae3c92-866d-4a45-8f6a-df31306e0052.mock.pstmn.io |
+| apiKey | demo-key-123 |
+
+**Select the environment:**
+
+Make sure your environment is selected in the top right of Postman before sending requests.
+
+
 
 ## How to Send a Request
 
