@@ -164,4 +164,12 @@ See [Error Handling](Error-Handling).
 _All error responses follow a consistent JSON structure:_ 
 
 
+<img width="538" height="200" alt="Format Player Profile" src="https://github.com/user-attachments/assets/c3077b0f-8508-456a-97a3-26a7ff9b4ea2" />
 
+**Fields:**
+
+* code - HTTP status code (e.g., 400, 401, 404, 500)
+* message - brief, human-readable explanation of the error
+* details - additional information to help debug the issue
+
+⚠️ _Note: Error responses are simulated in this mock API using Postman._
