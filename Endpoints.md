@@ -198,3 +198,13 @@ _Error responses use the [Error Model](Data-Models#error-model)._
 * details - additional information to help debug the issue
 
 ⚠️ _Note: Error responses are simulated in this mock API using Postman._
+
+
+***
+
+
+## Notes
+
+* All requests require authentication
+* All responses are returned in JSON format
+* Error responses follow a consistent structure
