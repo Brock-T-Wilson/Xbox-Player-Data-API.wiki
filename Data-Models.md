@@ -36,6 +36,10 @@ _Represents a player profile._
 
 _Represents player gameplay statistics._
 
+**Used in:**
+
+* [Get Player Stats](Endpoints#get-player-stats)
+
 <img width="538" height="200" alt="200 OK Player Stats" src="https://github.com/user-attachments/assets/93a3c5d9-d131-4320-98e8-b52502afd917" />
 
 
@@ -55,6 +59,10 @@ _Represents player gameplay statistics._
 ## Achievement Model
 
 _Represents a single in-game achievement._
+
+**Used in:**
+
+* [Get Player Achievements](Endpoints#get-player-achievements)
 
 
 <img width="538" height="300" alt="200 OK Player Achievements" src="https://github.com/user-attachments/assets/66eb9853-f0c2-4943-bfa9-771914b290c4" />
@@ -78,6 +86,10 @@ _Represents a single in-game achievement._
 
 _Represents the response returned when searching for players._
 
+**Used in:**
+
+* [Search Players](Endpoints#search-players)
+
 
 <img width="538" height="200" alt="200 OK Search Players" src="https://github.com/user-attachments/assets/a59248f1-c04a-4d94-9cfa-fd2eda2de415" />
 
@@ -93,6 +105,10 @@ _Each item in the "results" array follows the Player Model._
 ## Error Model 
 
 _Represents an error response._ 
+
+**Used in:**
+
+* All endpoints
 
 
 <img width="538" height="200" alt="400 Bad Request Player Profile" src="https://github.com/user-attachments/assets/d4a59729-d31a-421c-87c4-c019df99fbf1" />
