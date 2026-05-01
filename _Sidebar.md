@@ -14,4 +14,6 @@
 
 ## [Concepts](Concepts)
 
+## [Glossary](Glossary)
+
 ## [Disclaimer](Disclaimer)
