@@ -12,11 +12,17 @@ _All responses are returned in JSON format._
 
 _Represents a player profile._
 
+**Used in:**
+
+* [Get Player Profile](Endpoints#get-player-profile)
+
+* [Search Players](Endpoints#search-players)
+
 <img width="538" height="200" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/43db06d7-f46f-4c77-a964-d584a68ae088" />
 
 
 
-**Properties:**
+**Fields:**
 
 | Field | Type | Description |
 |----------|----------|----------|
@@ -34,7 +40,7 @@ _Represents player gameplay statistics._
 
 
 
-**Properties:**
+**Fields:**
 
 | Field | Type | Description |
 |----------|----------|----------|
@@ -54,7 +60,7 @@ _Represents a single in-game achievement._
 <img width="538" height="300" alt="200 OK Player Achievements" src="https://github.com/user-attachments/assets/66eb9853-f0c2-4943-bfa9-771914b290c4" />
 
 
-**Properties:**
+**Fields:**
 
 | Field | Type | Description |
 |----------|----------|----------|
@@ -75,7 +81,7 @@ _Represents the response returned when searching for players._
 
 <img width="538" height="200" alt="200 OK Search Players" src="https://github.com/user-attachments/assets/a59248f1-c04a-4d94-9cfa-fd2eda2de415" />
 
-**Properties:**
+**Fields:**
 
 | Field | Type | Description |
 |----------|----------|----------|
@@ -93,7 +99,7 @@ _Represents an error response._
 
 
 
-**Properties:**
+**Fields:**
 
 | Field | Type | Description |
 |----------|----------|----------|
