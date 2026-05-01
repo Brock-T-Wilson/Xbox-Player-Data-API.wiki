@@ -97,7 +97,7 @@ _Let's test the API by retrieving a player profile._
 
 *Example Response: (200 OK)*
 
-<img width="538" height="161" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/dff25114-c870-4d3c-9b6c-c97d3438c214" />
+<img width="538" height="200" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/dff25114-c870-4d3c-9b6c-c97d3438c214" />
 
 ## Next Steps
 
