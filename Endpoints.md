@@ -66,6 +66,9 @@ _Uses the [Search Players Response](Data-Models#search-players-response)._
 See [Error Handling](Error-Handling).
 
 
+***
+
+
 ## Get Player Profile
 
 | Method | Endpoint |
@@ -98,6 +101,9 @@ _Uses the [Player Model](Data-Models#player-model)._
 | 500 | Internal Server Error |
 
 See [Error Handling](Error-Handling).
+
+
+***
 
 
 ## Get Player Stats
@@ -135,6 +141,10 @@ _Uses the [Player Stats Model](Data-Models#player-stats-model)._
 
 See [Error Handling](Error-Handling)
 
+
+***
+
+
 ## Get Player Achievements
 
 | Method | Endpoint |
@@ -167,6 +177,10 @@ _Uses the [Player Achievements Response](Data-Models#players-achievement-respons
 | 500 | Internal Server Error |
 
 See [Error Handling](Error-Handling).
+
+
+***
+
 
 ## Error Response Format 
 
