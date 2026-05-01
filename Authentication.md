@@ -106,11 +106,11 @@ You can simulate different responses using mock headers:
 
 | Status | Header |
 |----------|----------|
-| 200 | x-mock-response-code: 200 |
-| 400 | x-mock-response-code: 400 |
-| 401 | x-mock-response-code: 401 |
-| 404 | x-mock-response-code: 404 |
-| 500 | x-mock-response-code: 500 |
+| 200 | `x-mock-response-code:` 200 |
+| 400 | `x-mock-response-code:` 400 |
+| 401 | `x-mock-response-code:` 401 |
+| 404 | `x-mock-response-code:` 404 |
+| 500 | `x-mock-response-code:` 500 |
 
 
 ## Error Handling
