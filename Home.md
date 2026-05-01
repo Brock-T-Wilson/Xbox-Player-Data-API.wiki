@@ -59,5 +59,5 @@ This documentation is designed to be easy to understand for both new and experie
 | Response | Data returned by the API after a request is made. |
 | Authentication | Process of verifying a user or application using an API key. |
 | JSON | Lightweight data format used for API responses. | 
-| RESTful API | An API that follows REST principles, using standard HTTP methods and stateless communication. |
 | HTTP Status Code | A numeric code returned by the API indicating the result of a request (e.g., 200, 404, 500). |
+| RESTful API | An API that follows REST principles, using standard HTTP methods and stateless communication. |
