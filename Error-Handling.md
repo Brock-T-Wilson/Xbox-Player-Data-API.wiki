@@ -132,7 +132,7 @@ _Include the following header in your request:_
 
 | Key | Value |
 |----------|----------|
-| x-mock-response-code | <status_code> |
+| ``x-mock-response-code`` | <status_code> |
 
 _The mock server will return the corresponding response example for that status code._
 
