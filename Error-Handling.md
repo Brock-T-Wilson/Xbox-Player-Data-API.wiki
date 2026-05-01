@@ -38,7 +38,7 @@ _When working with the API:_
 _This is the standard format for all error responses returned by the API._
 
 
-<img width="538" height="161" alt="Format Player Profile" src="https://github.com/user-attachments/assets/756d30eb-4fd5-40ca-818a-7a00fa3fb1b9" />
+<img width="538" height="200" alt="Format Player Profile" src="https://github.com/user-attachments/assets/756d30eb-4fd5-40ca-818a-7a00fa3fb1b9" />
 
 
 
@@ -51,7 +51,7 @@ _Player profile retrieved successfully._
 **Example:**
 
 
-<img width="538" height="161" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/6e63ceaa-0d01-4c78-bef1-64b38d0a5136" />
+<img width="538" height="200" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/6e63ceaa-0d01-4c78-bef1-64b38d0a5136" />
 
 
 ***
@@ -68,7 +68,7 @@ _The request was invalid or malformed._
 
 **Example:**
 
-<img width="538" height="161" alt="400 Bad Request Player Profile" src="https://github.com/user-attachments/assets/baf61af1-0cd6-463d-9598-813d7bb357ee" />
+<img width="538" height="200" alt="400 Bad Request Player Profile" src="https://github.com/user-attachments/assets/baf61af1-0cd6-463d-9598-813d7bb357ee" />
 
 
 
@@ -86,7 +86,7 @@ _Authentication failed or was not provided._
 
 **Example:**
 
-<img width="538" height="161" alt="401 Unauthorized Player Profile" src="https://github.com/user-attachments/assets/0d12cb89-f230-4971-98d2-8acb085a664b" />
+<img width="538" height="200" alt="401 Unauthorized Player Profile" src="https://github.com/user-attachments/assets/0d12cb89-f230-4971-98d2-8acb085a664b" />
 
 
 
@@ -103,7 +103,7 @@ _The requested resource does not exist._
 **Example:**
 
 
-<img width="538" height="161" alt="404 Not Found Player Profile" src="https://github.com/user-attachments/assets/72668e9c-60c5-4541-9701-70407cd6f37d" />
+<img width="538" height="200" alt="404 Not Found Player Profile" src="https://github.com/user-attachments/assets/72668e9c-60c5-4541-9701-70407cd6f37d" />
 
 
 ***
@@ -116,7 +116,7 @@ _An unexpected error occurred on the server._
 
 **Example:**
 
-<img width="538" height="161" alt="500 Internal Server Error Player Profile" src="https://github.com/user-attachments/assets/1730de74-9b48-402b-8424-b21141377fe1" />
+<img width="538" height="200" alt="500 Internal Server Error Player Profile" src="https://github.com/user-attachments/assets/1730de74-9b48-402b-8424-b21141377fe1" />
 
 
 
@@ -138,12 +138,12 @@ _The mock server will return the corresponding response example for that status 
 
 **Example:**
 
-<img width="538" height="161" alt="Screenshot 2026-04-30 133225" src="https://github.com/user-attachments/assets/3082c9bb-7955-430f-a9a2-dea7455d65f2" />
+<img width="538" height="200" alt="Screenshot 2026-04-30 133225" src="https://github.com/user-attachments/assets/3082c9bb-7955-430f-a9a2-dea7455d65f2" />
 
 
 **Response:**
 
-<img width="538" height="161" alt="Screenshot 2026-04-30 133138" src="https://github.com/user-attachments/assets/bcf7374d-d872-4c85-ae14-61e2cf9c577d" />
+<img width="538" height="200" alt="Screenshot 2026-04-30 133138" src="https://github.com/user-attachments/assets/bcf7374d-d872-4c85-ae14-61e2cf9c577d" />
 
 
 ## Best Practices
