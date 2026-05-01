@@ -40,7 +40,7 @@ _All requests must include the following header:_
 
 **Description:**
 
-_Searches for players by gamertag._
+_Searches for players by [gamertag](Glossary#gamertag)._
 
 **Example Request:**
 
