@@ -1,13 +1,13 @@
 #            Xbox Player Data API
 
-
+_A mock API for retrieving Xbox player data._
 
 <img width="250" height="250" alt="xbox logo 2" src="https://github.com/user-attachments/assets/8225a86d-d1b5-4227-ae87-cc5777ebff57" />
 
 
 
 
-A RESTful API retrieving Xbox-style player data including:
+**Features:**
 
 * Profiles 👤
 * Achievements 🏆
@@ -37,20 +37,27 @@ A RESTful API retrieving Xbox-style player data including:
 
 ## Overview
 
-The Xbox Player Data API is a mock RESTful service designed to demonstrate how developers can retrieve and work with Xbox user data. This API provides access to player profiles, achievements, and game statistics through structured HTTP requests. This project is intended for technical writing portfolio purposes and showcases clear, organized API documentation, including endpoint descriptions, request and response examples, and error handling. The API follows standard REST conventions, uses JSON for data formatting, and is designed to be easy to understand for both new and experienced developers.
+
+The Xbox Player Data API is a mock RESTful service designed to demonstrate how developers can retrieve and interact with player data using structured HTTP requests.
+
+This API provides read-only access to player profiles, achievements, and gameplay statistics through GET endpoints. All responses are returned in JSON format, following standard REST conventions.
+
+The API is powered by a Postman mock server and is intended for technical writing portfolio purposes. It showcases clear, organized API documentation, including endpoint definitions, request and response examples, data models, and error handling.
+
+This documentation is designed to be easy to understand for both new and experienced developers.
 
 ## Glossary
 
 | Term | Definition | 
 |----------|----------|
 | Gamertag | Unique display name of an Xbox player. | 
-| XUID | Xbox User ID - Unique numeric identifier assigned to each player. | 
+| XUID | Xbox User ID - A unique numeric identifier assigned to each player. | 
 | Achievements | Rewards unlocked by completing in-game objectives. |
 | Gamerscore | Numeric value representing a players achievement progress across all games. |
-| Endpoints | A specific API route used to access or modify data. |
-| Request | A call made to the API to retrieve or send data. |
+| Endpoints | A specific API route used to data. |
+| Request | A request sent by a client to an API endpoint to retrieve data. |
 | Response | Data returned by the API after a request is made. |
 | Authentication | Process of verifying a user or application using an API key. |
-| Rate Limit | Maximum number of API requests allowed in a given time period. |
 | JSON | Lightweight data format used for API responses. | 
-| RESTful API | Interface that two computer systems use to exchange information securely over the internet. |
+| RESTful API | An API that follows REST principles, using standard HTTP methods and stateless communication. |
+| HTTP Status Code | A numeric code returned by the API indicating the result of a request (e.g., 200, 404, 500). |
