@@ -54,14 +54,30 @@ The Xbox Player Data API is a mock RESTful service that provides read-only acces
 
 [Concepts](Concepts)
 
+[Glossary](Glossary)
+
 [Disclaimer](Disclaimer)
+
+
+***
+
 
 ## Example Response
 
 <img width="538" height="200" alt="200 OK Player Profile" src="https://github.com/user-attachments/assets/52d64194-4fc7-4763-acf7-2d8b06dcd7d6" />
+
+
+***
+
 
 ## Notes
 
 * This is a mock API for demonstration purposes
 * All data is fictional
 * Authentication is simulated in the mock server
+
+
+## Glossary
+
+_For definitions of key terms, see the [Glossary](Glossary) page._
+
