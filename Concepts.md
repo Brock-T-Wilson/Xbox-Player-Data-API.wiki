@@ -1,20 +1,22 @@
 # Concepts 🧠
 
-_This section explains the core concepts behind the Xbox Player Data API._
+_This section explains key design principles and behaviors of the Xbox Player Data API._
 
 ***
 
 ## Requests and Responses
 
-_The API follows a request-response model._
+_The API follows a standard request-response model using HTTP._
+
+_All responses are returned in JSON format._
 
 * A client sends a request to an endpoint
-* The API processes the request
+* The API processes the request performs the appropriate action
 * A response is returned in JSON format
 
 **Example Flow:**
 
-Client → API → Response
+Client → API → JSON Response
 
 
 ## HTTP Methods
@@ -23,40 +25,36 @@ _The API uses standard HTTP methods to define actions._
 
 | Method | Purpose |
 |----------|----------|
-| GET | Retrieve Data |
-| POST | Create Data (not used in this API) |
-| PUT | Replace Data (not used) |
-| PATCH | Update Data (not used) |
-| DELETE | Remove Data (not used) |
+| `GET` | Retrieve Data |
 
- _This API primarily uses GET requests for data retrieval._
+ _This API uses the_ `GET` _requests to retrieve data._
 
 ## Endpoints
 
-_An endpoint is a specific path used to access data._
+_An endpoint is a URL path used to access a specific resource in the API._
 
 **Example:**
 
 `/players/{gamertag}`
 
-* /players → resource
-* {gamertag} → parameter
+* `/players` - resource
+* `{gamertag}` - parameter
 
 
-## Path Parameters
+## Query Parameters
 
 **Example:**
 
-`/players/Player123`
+`/players?gamertag=Player123`
 
-* Player123 replaces {gamertag}
-* This lets you request different players
+* `gamertag` is a query parameter
+* This allows filtering players by gamertag
 
 ## Authentication Concept
 
-_All requests require authentication using an API key._
+_Authentication is required for all endpoints._
 
-* Sent in the Authorization header
+* Included in the `Authorization` header
 * Uses the Bearer token format
 
 `Authorization: Bearer {{apiKey}}`
@@ -65,7 +63,7 @@ _For full details, see [Authentication](Authentication)_
 
 ## JSON Data Format
 
-_All responses are returned in JSON (JavaScript Object Notation)._
+_All responses are returned in JSON (JavaScript Object Notation) format._
 
 **Example:**
 
@@ -73,7 +71,7 @@ _All responses are returned in JSON (JavaScript Object Notation)._
 
 ## Idempotency
 
-_GET requests are idempotent, meaning:_
+`GET` _requests are idempotent, meaning:_
 
 Making the same request multiple times produces the same result and does not change data.
 
@@ -81,8 +79,8 @@ Making the same request multiple times produces the same result and does not cha
 
 _When a request fails:_
 
-* The API returns a status code
-* A structured error response is provided
+* The API returns an HTTP status code
+* A structured error response is included in the response body
 
 See [Error Handling](Error-Handling) for details.
 
@@ -96,10 +94,10 @@ See [Error Handling](Error-Handling) for details.
 
 ## API Design Notes 
 
-* All timestamps use UTC (ISO 8601 format)
 * Gamertags are case-insensitive
-* XUID is the internal unique identifier
+* XUID is the unique identifier for a player
 * All endpoints are designed to require authentication
+* Endpoints follow RESTful design principles
 
 
 
